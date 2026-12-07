@@ -9,7 +9,7 @@ button{font-family:inherit}
 img{max-width:100%}
 
 /* Top bar */
-.topbar{display:flex;flex-wrap:wrap;align-items:center;gap:10px 24px;padding:12px 32px;background:#121823}
+.topbar{display:flex;flex-wrap:wrap;align-items:center;gap:10px 24px;padding:12px max(32px,calc((100% - 1280px)/2 + 32px));background:#121823}
 .brand{font-size:17px;font-weight:700;color:#fff;letter-spacing:.06em}
 .brand span{font-weight:400;color:#7fb8e6;letter-spacing:.02em}
 .topnav{display:flex;gap:20px;font-size:13px;text-transform:uppercase;letter-spacing:.06em}
@@ -17,7 +17,7 @@ img{max-width:100%}
 .topnav a.on{color:#fff}
 
 /* Shared blocks */
-.wrap{max-width:1080px;margin:0 auto;padding-left:32px;padding-right:32px}
+.wrap{max-width:1280px;margin:0 auto;padding-left:32px;padding-right:32px}
 .panel{background:#212b3b;border-radius:4px}
 .label{font-size:12px;letter-spacing:.06em;color:#8a9aab}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 22px;border:none;border-radius:3px;background:#4f7a1c;color:#fff;font-size:15px;font-weight:600;cursor:pointer}
@@ -30,12 +30,12 @@ img{max-width:100%}
 
 /* ---------- Welcome page ---------- */
 .hero{background-color:#1b2638;background-image:url(assets/contours.svg);background-size:cover;background-position:right center;background-repeat:no-repeat;border-bottom:1px solid #2f3c52}
-.hero .wrap{padding-top:88px;padding-bottom:96px}
-.eyebrow{font-size:14px;letter-spacing:.14em;color:#7fb8e6;margin-bottom:16px}
-.hero h1{margin:0 0 16px 0;font-size:60px;line-height:1.05;font-weight:700;color:#fff;max-width:760px;letter-spacing:-.01em}
-.hero .sub{font-size:24px;color:#fff;margin-bottom:14px}
-.hero .body{font-size:17px;line-height:1.6;max-width:640px;margin-bottom:18px}
-.hero .slogan{font-family:'Barlow Condensed',sans-serif;font-size:22px;font-weight:600;color:#fff;letter-spacing:.02em;margin-bottom:28px}
+.hero .wrap{padding-top:104px;padding-bottom:112px}
+.eyebrow{font-size:14px;letter-spacing:.14em;color:#7fb8e6;margin-bottom:24px}
+.hero h1{margin:0 0 24px 0;font-size:60px;line-height:1.1;font-weight:700;color:#fff;max-width:760px;letter-spacing:-.01em}
+.hero .sub{font-size:24px;line-height:1.4;color:#fff;margin-bottom:22px}
+.hero .body{font-size:17px;line-height:1.75;max-width:640px;margin-bottom:28px}
+.hero .slogan{font-family:'Barlow Condensed',sans-serif;font-size:22px;font-weight:600;color:#fff;letter-spacing:.02em;margin-bottom:40px}
 
 .spot{display:flex;flex-wrap:wrap;align-items:stretch;background:#243552;border:1px solid #4a6a96;border-radius:4px;overflow:hidden;color:#c7d3df}
 .spot:hover{color:#c7d3df;border-color:#7fb8e6}
@@ -48,17 +48,17 @@ img{max-width:100%}
 .spot .btn{align-self:flex-start;margin-top:8px}
 .spot-art{flex:1 1 260px;min-height:200px;background-color:#1e2a3f;background-image:repeating-linear-gradient(90deg,transparent 0,transparent 31px,#283a57 31px,#283a57 32px);display:flex;align-items:center;justify-content:center}
 
-.section{padding-top:40px}
+.section{padding-top:48px}
 .section h2{margin:0 0 6px 0;font-size:13px;font-weight:500;letter-spacing:.14em;color:#8a9aab}
 .modlist{border-top:1px solid #2f3c52}
 .modrow{display:flex;align-items:center;gap:16px;padding:14px 4px;border-bottom:1px solid #2f3c52}
 .modrow svg{flex:none}
 .modrow .name{font-size:17px;font-weight:600;color:#fff}
 .modrow p{font-size:15px;line-height:1.5;margin:0}
-.closing{padding-top:40px;padding-bottom:56px;font-size:24px;font-weight:600;color:#fff}
+.closing{padding-top:48px;padding-bottom:64px;font-size:24px;font-weight:600;color:#fff}
 
 /* ---------- Release page ---------- */
-.page{max-width:1180px;margin:0 auto;padding:28px 36px 64px}
+.page{max-width:1280px;margin:0 auto;padding:28px 32px 64px}
 .crumbs{font-size:13px;color:#8a9aab;margin-bottom:8px}
 .badge{display:inline-block;padding:3px 10px;border-radius:3px;background:#2f4a70;color:#fff;font-size:12px;font-weight:600;letter-spacing:.08em;margin-bottom:10px}
 .page h1{margin:0 0 4px 0;font-size:36px;font-weight:600;color:#fff}
