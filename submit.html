@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>New project submission – Human Mods</title>
+<meta name="theme-color" content="#121823">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <a class="brand" href="index.html">HUMAN MODS <span>Workshop</span></a>
+  <nav class="topnav"><a href="index.html">Discover</a><a class="on" href="submit.html">Create</a><a href="release.html#issues">Community</a></nav>
+</header>
+
+<main class="submit-page">
+  <div class="crumbs"><a href="index.html">Workshop</a> › Create › New project</div>
+  <div class="panel form">
+    <div class="kicker">HUMAN MODS · NEW PROJECT SUBMISSION</div>
+    <h1>World Mod v0.0.1</h1>
+
+    <div class="field">
+      <h3>Project objective</h3>
+      <p>To modify the conditions that determine which human bodies can participate in society.</p>
+    </div>
+    <div class="field">
+      <h3>Required biological modifications</h3>
+      <p>None.</p>
+    </div>
+    <div class="field">
+      <h3>Modification target</h3>
+      <p>The world in which the body exists.</p>
+    </div>
+
+    <div class="form-actions">
+      <button class="btn" type="button" id="submit">Submit project</button>
+    </div>
+
+    <div class="rejected" id="rejected" role="alert" hidden>
+      <div class="title">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#e5534b" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 7v6M12 16.5v.5"/></svg>
+        Submission rejected.
+      </div>
+      <p>Invalid modification target.</p>
+      <p style="margin:0">Please select a component of the human body.</p>
+    </div>
+  </div>
+</main>
+
+<script>
+document.getElementById('submit').addEventListener('click', function () {
+  var box = document.getElementById('rejected');
+  box.hidden = true;
+  setTimeout(function () { box.hidden = false; box.scrollIntoView({ behavior: 'smooth', block: 'nearest' }); }, 350);
+});
+</script>
+</body>
+</html>

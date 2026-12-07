@@ -1,0 +1,178 @@
+/* Human Mods Workshop: shared styles */
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#1a2230;color:#c7d3df;font-family:Rubik,system-ui,sans-serif}
+a{color:#7fb8e6;text-decoration:none}
+a:hover{color:#fff}
+p{margin:0 0 12px 0}
+button{font-family:inherit}
+img{max-width:100%}
+
+/* Top bar */
+.topbar{display:flex;flex-wrap:wrap;align-items:center;gap:10px 24px;padding:12px 32px;background:#121823}
+.brand{font-size:17px;font-weight:700;color:#fff;letter-spacing:.06em}
+.brand span{font-weight:400;color:#7fb8e6;letter-spacing:.02em}
+.topnav{display:flex;gap:20px;font-size:13px;text-transform:uppercase;letter-spacing:.06em}
+.topnav a{color:#c7d3df}
+.topnav a.on{color:#fff}
+
+/* Shared blocks */
+.wrap{max-width:1080px;margin:0 auto;padding-left:32px;padding-right:32px}
+.panel{background:#212b3b;border-radius:4px}
+.label{font-size:12px;letter-spacing:.06em;color:#8a9aab}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 22px;border:none;border-radius:3px;background:#4f7a1c;color:#fff;font-size:15px;font-weight:600;cursor:pointer}
+.btn:hover{color:#fff;background:#5d8f22}
+.btn-ghost{min-height:40px;padding:0 12px;border:1px solid #2f3c52;border-radius:3px;background:#1a2230;color:#fff;cursor:pointer;font-size:14px}
+.btn-ghost.on-up{background:#4f7a1c}
+.btn-ghost.on-down{background:#8a3b2b}
+.btn-ghost.on-help{background:#2f4a70}
+.muted{color:#8a9aab}
+
+/* ---------- Welcome page ---------- */
+.hero{background-color:#1b2638;background-image:url(assets/contours.svg);background-size:cover;background-position:right center;background-repeat:no-repeat;border-bottom:1px solid #2f3c52}
+.hero .wrap{padding-top:88px;padding-bottom:96px}
+.eyebrow{font-size:14px;letter-spacing:.14em;color:#7fb8e6;margin-bottom:16px}
+.hero h1{margin:0 0 16px 0;font-size:60px;line-height:1.05;font-weight:700;color:#fff;max-width:760px;letter-spacing:-.01em}
+.hero .sub{font-size:24px;color:#fff;margin-bottom:14px}
+.hero .body{font-size:17px;line-height:1.6;max-width:640px;margin-bottom:18px}
+.hero .slogan{font-family:'Barlow Condensed',sans-serif;font-size:22px;font-weight:600;color:#fff;letter-spacing:.02em;margin-bottom:28px}
+
+.spot{display:flex;flex-wrap:wrap;align-items:stretch;background:#243552;border:1px solid #4a6a96;border-radius:4px;overflow:hidden;color:#c7d3df}
+.spot:hover{color:#c7d3df;border-color:#7fb8e6}
+.spot-text{flex:999 1 480px;padding:28px 32px;display:flex;flex-direction:column;gap:10px}
+.spot-tags{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.tag-new{padding:4px 10px;border-radius:3px;background:#4f7a1c;color:#fff;font-size:12px;font-weight:700;letter-spacing:.12em}
+.spot-title{font-size:38px;font-weight:700;color:#fff;line-height:1.1}
+.spot-meta{font-size:14px;color:#8a9aab;font-style:italic}
+.spot-line{font-size:19px;color:#fff}
+.spot .btn{align-self:flex-start;margin-top:8px}
+.spot-art{flex:1 1 260px;min-height:200px;background-color:#1e2a3f;background-image:repeating-linear-gradient(90deg,transparent 0,transparent 31px,#283a57 31px,#283a57 32px);display:flex;align-items:center;justify-content:center}
+
+.section{padding-top:40px}
+.section h2{margin:0 0 6px 0;font-size:13px;font-weight:500;letter-spacing:.14em;color:#8a9aab}
+.modlist{border-top:1px solid #2f3c52}
+.modrow{display:flex;align-items:center;gap:16px;padding:14px 4px;border-bottom:1px solid #2f3c52}
+.modrow svg{flex:none}
+.modrow .name{font-size:17px;font-weight:600;color:#fff}
+.modrow p{font-size:15px;line-height:1.5;margin:0}
+.closing{padding-top:40px;padding-bottom:56px;font-size:24px;font-weight:600;color:#fff}
+
+/* ---------- Release page ---------- */
+.page{max-width:1180px;margin:0 auto;padding:28px 36px 64px}
+.crumbs{font-size:13px;color:#8a9aab;margin-bottom:8px}
+.badge{display:inline-block;padding:3px 10px;border-radius:3px;background:#2f4a70;color:#fff;font-size:12px;font-weight:600;letter-spacing:.08em;margin-bottom:10px}
+.page h1{margin:0 0 4px 0;font-size:36px;font-weight:600;color:#fff}
+.byline{font-size:14px;color:#8a9aab;font-style:italic;margin-bottom:20px}
+.cols{display:flex;flex-wrap:wrap;gap:24px}
+.main{flex:999 1 560px;min-width:0}
+.side{flex:1 1 280px;min-width:0;display:flex;flex-direction:column;gap:14px}
+.city{height:300px;border-radius:4px;background-color:#1b2638;background-image:url(assets/night-city.svg);background-size:cover;background-position:center bottom;background-repeat:no-repeat}
+
+.tabs{display:flex;flex-wrap:wrap;gap:4px;margin-top:20px;border-bottom:1px solid #2f3c52}
+.tab{white-space:nowrap;min-height:46px;padding:10px 18px;border:none;border-bottom:3px solid transparent;background:none;color:#8a9aab;font-size:14px;text-transform:uppercase;letter-spacing:.06em;cursor:pointer}
+.tab[aria-selected="true"]{border-bottom-color:#7fb8e6;color:#fff;font-weight:600}
+.tabpane{margin-top:20px}
+.tabpane[hidden]{display:none}
+
+.overview{padding:24px 28px;font-size:15px;line-height:1.65}
+.note{margin-top:18px}
+.note summary{display:flex;align-items:center;justify-content:space-between;min-height:52px;padding:10px 16px;border:1px solid #2f3c52;border-radius:4px;background:#1a2230;color:#fff;font-size:18px;font-weight:600;cursor:pointer;list-style:none}
+.note summary::-webkit-details-marker{display:none}
+.note summary .hint{font-size:14px;font-weight:400;color:#7fb8e6}
+.note summary .hint::after{content:"Expand ▾"}
+.note[open] summary .hint::after{content:"Collapse ▴"}
+.note-body{padding:18px 4px 0}
+
+.review{display:flex;gap:14px;padding:18px 22px;font-size:15px;line-height:1.6;margin-bottom:12px}
+.avatar{width:42px;height:42px;flex:none;border-radius:3px;background:#3b5478;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:600}
+.review .who{font-weight:600;color:#fff}
+.review .meta{font-size:13px;color:#8a9aab;margin-bottom:10px}
+.stars{color:#e8c15a}
+.review .text{flex:1;min-width:0}
+.photo{display:block;width:320px;max-width:100%;height:240px;object-fit:cover;border-radius:3px;margin-bottom:12px}
+.review .btn-ghost{min-height:36px;font-size:13px;color:#c7d3df}
+
+.issues{overflow:hidden}
+.issues-head{padding:12px 20px;border-bottom:1px solid #2f3c52;font-size:13px;color:#8a9aab}
+.issue-link{display:flex;gap:12px;align-items:flex-start;width:100%;text-align:left;padding:16px 20px;min-height:64px;border:none;background:none;color:#c7d3df;cursor:pointer}
+.issue-link:hover{background:#26324a}
+.issue-link .t{display:block;font-size:16px;font-weight:600;color:#fff}
+.issue-link .s{font-size:13px;color:#8a9aab}
+.back{min-height:36px;padding:4px 0;border:none;background:none;color:#7fb8e6;font-size:14px;cursor:pointer}
+.thread h2{margin:8px 0 6px 0;font-size:22px;color:#fff}
+.thread-meta{font-size:13px;color:#8a9aab;margin-bottom:18px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.pill-open{padding:2px 10px;border-radius:999px;background:#3f6a1f;color:#fff;font-weight:600}
+.thread-body{border-left:2px solid #2f3c52;padding-left:18px;font-size:15px;line-height:1.6}
+.thread-post{padding:16px 20px}
+.thread-post .head{font-size:13px;color:#8a9aab;margin-bottom:8px}
+.thread-post .head strong{color:#fff}
+
+.install{padding:18px 20px}
+.install .btn{width:100%;min-height:50px;font-size:16px}
+.install .btn.done{background:#3b5478}
+.agreement{margin-top:14px;padding-top:12px;border-top:1px solid #2f3c52;font-size:14px}
+.agreement .label{margin-bottom:8px}
+.agreement p{margin:0 0 4px 0}
+.rate{display:flex;gap:8px;margin-top:14px}
+.rate .btn-ghost{flex:1}
+.featured{padding:18px 20px;font-size:14px}
+.featured .label{margin-bottom:10px}
+.featured .item{padding:8px 0;border-bottom:1px solid #2f3c52}
+.featured .item:last-child{border-bottom:none}
+.featured strong{color:#fff}
+
+/* ---------- Submission page ---------- */
+.submit-page{max-width:820px;margin:0 auto;padding:28px 32px 64px}
+.form{padding:24px 28px}
+.form .kicker{font-size:13px;letter-spacing:.08em;color:#8a9aab;margin-bottom:10px}
+.form h1{margin:0 0 18px 0;font-size:30px;font-weight:600;color:#fff}
+.field{border-top:1px solid #2f3c52;padding:16px 0}
+.field h3{margin:0 0 8px 0;font-size:16px;color:#fff}
+.field p{margin:0;font-size:16px;line-height:1.55}
+.form-actions{border-top:1px solid #2f3c52;padding-top:18px;display:flex;gap:12px;flex-wrap:wrap}
+.rejected{margin-top:18px;padding:16px 20px;border:1px solid #8a3b2b;border-radius:4px;background:#2a2026;font-size:16px;line-height:1.55}
+.rejected[hidden]{display:none}
+.rejected .title{display:flex;align-items:center;gap:10px;font-weight:600;color:#fff;margin-bottom:10px}
+.rejected p{margin:0 0 8px 0}
+
+.foot{border-top:1px solid #2f3c52;padding:20px 32px;font-size:13px;color:#8a9aab;text-align:center}
+
+/* ---------- Phones ---------- */
+@media (max-width:700px){
+  .topbar{padding:12px 18px}
+  .wrap{padding-left:18px;padding-right:18px}
+  .hero{background-position:70% center}
+  .hero .wrap{padding-top:52px;padding-bottom:56px}
+  .eyebrow{font-size:12px}
+  .hero h1{font-size:38px}
+  .hero .sub{font-size:20px}
+  .hero .body{font-size:16px}
+  .hero .slogan{font-size:20px}
+  .section{padding-top:28px}
+  .spot-text{padding:22px 20px}
+  .spot-title{font-size:30px}
+  .spot-line{font-size:17px}
+  .spot-art{min-height:120px}
+  .spot-art svg{width:72px;height:72px}
+  .closing{font-size:20px;padding-top:28px;padding-bottom:40px}
+
+  .page{padding:20px 16px 48px}
+  .page h1{font-size:28px}
+  .city{height:180px}
+  .tab{flex:1;padding:10px 6px;font-size:12px;letter-spacing:.03em}
+  .overview{padding:18px 16px}
+  .note summary{font-size:16px}
+  .review{padding:16px 14px;gap:12px}
+  .avatar{width:36px;height:36px}
+  .photo{width:100%;height:auto;aspect-ratio:4/3}
+  .issue-link{padding:14px 16px}
+  .thread h2{font-size:19px}
+  .thread-body{padding-left:12px}
+  .thread-post{padding:14px 16px}
+
+  .submit-page{padding:20px 16px 48px}
+  .form{padding:20px 16px}
+  .form h1{font-size:26px}
+  .form-actions .btn{width:100%}
+}
+@media (max-width:360px){.tab{font-size:11px;padding:10px 4px;letter-spacing:0}}
