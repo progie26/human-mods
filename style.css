@@ -106,6 +106,13 @@ img{max-width:100%}
 .thread-post{padding:16px 20px}
 .thread-post .head{font-size:13px;color:#8a9aab;margin-bottom:8px}
 .thread-post .head strong{color:#fff}
+.thread-post.reply{margin-top:12px}
+.post-head{display:flex;align-items:center;gap:12px;margin-bottom:12px}
+.post-head .who{font-weight:600;color:#fff}
+.post-head .role{font-size:13px;color:#8a9aab}
+.avatar-user{background:#46566e}
+.thread .kicker{font-size:13px;letter-spacing:.08em;color:#8a9aab;margin-top:8px}
+.reply-btn{margin-top:12px;min-height:36px;font-size:13px;color:#c7d3df}
 
 .install{padding:18px 20px}
 .install .btn{width:100%;min-height:50px;font-size:16px}
@@ -159,7 +166,8 @@ img{max-width:100%}
   .page{padding:20px 16px 48px}
   .page h1{font-size:28px}
   .city{height:180px}
-  .tab{flex:1;padding:10px 6px;font-size:12px;letter-spacing:.03em}
+  .tabs{display:grid;grid-template-columns:1fr 1fr;gap:0}
+  .tab{padding:10px 6px;font-size:12px;letter-spacing:.03em}
   .overview{padding:18px 16px}
   .note summary{font-size:16px}
   .review{padding:16px 14px;gap:12px}

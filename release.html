@@ -31,6 +31,7 @@
         <button class="tab" role="tab" data-tab="overview" aria-selected="true">Overview</button>
         <button class="tab" role="tab" data-tab="reviews" aria-selected="false">Reviews (2)</button>
         <button class="tab" role="tab" data-tab="issues" aria-selected="false">Issues (1)</button>
+        <button class="tab" role="tab" data-tab="discussions" aria-selected="false">Discussions (1)</button>
       </nav>
 
       <div class="tabpane" id="pane-overview">
@@ -108,6 +109,41 @@
               <p>I'm not sure whether this is the right place to report the problem.</p>
               <p style="margin:0">I just don't know where else to go.</p>
             </article>
+            <article class="panel thread-post reply">
+              <div class="post-head"><div class="avatar avatar-user" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c1.2-3.6 4-5.5 7-5.5s5.8 1.9 7 5.5"/></svg></div><div><div class="who">Community Volunteer</div><div class="role">Contributor</div></div></div>
+              <p style="margin:0">Sleepless does not control workplace policies. Users remain technically free to install or remove the modification whenever they wish.</p>
+            </article>
+            <article class="panel thread-post reply">
+              <div class="post-head"><div class="avatar">M</div><div><div class="who">Mira_R</div></div></div>
+              <p>Thank you.</p>
+              <p>I understand that I can remove Sleepless.</p>
+              <p style="margin:0">What I cannot remove is the world that was built around it.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+
+      <div class="tabpane" id="pane-discussions" hidden>
+        <div class="panel issues" id="discussion-list">
+          <div class="issues-head">Human Mods · Community discussion</div>
+          <button class="issue-link" type="button" id="open-withdrawal">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#7fb8e6" stroke-width="2" aria-hidden="true" style="margin-top:3px;flex:none"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg>
+            <span><span class="t">Sleepless — Proposed Withdrawal</span><span class="s">Announcement by Alex Chen · Open for community responses</span></span>
+          </button>
+        </div>
+        <div class="thread" id="withdrawal-thread" hidden>
+          <button class="back" type="button" id="back-discussions">← All discussions</button>
+          <div class="kicker">HUMAN MODS · COMMUNITY DISCUSSION</div>
+          <h2>Sleepless — Proposed Withdrawal</h2>
+          <div class="thread-body">
+            <article class="panel thread-post reply">
+              <div class="post-head"><div class="avatar">M</div><div><div class="who">Mira_R</div><div class="role">Community member</div></div></div>
+              <p>Please don’t take it away.</p>
+              <p>I still enjoy being awake at night sometimes. I can paint, listen to the rain or sit in the kitchen when the house is quiet.</p>
+              <p>I don’t want everyone to go back to the way things were.</p>
+              <p style="margin:0">I just want us to be allowed to stop.</p>
+            </article>
+            <button class="btn-ghost reply-btn" type="button">Reply</button>
           </div>
         </div>
       </div>
@@ -141,6 +177,8 @@
   var tabs = document.querySelectorAll('.tab');
   var list = document.getElementById('issue-list');
   var thread = document.getElementById('issue-thread');
+  var dList = document.getElementById('discussion-list');
+  var dThread = document.getElementById('withdrawal-thread');
 
   function showTab(name, openThread) {
     tabs.forEach(function (t) {
@@ -148,8 +186,11 @@
       t.setAttribute('aria-selected', on ? 'true' : 'false');
       document.getElementById('pane-' + t.dataset.tab).hidden = !on;
     });
-    list.hidden = !!openThread;
-    thread.hidden = !openThread;
+    list.hidden = name === 'issues' && !!openThread;
+    thread.hidden = !(name === 'issues' && openThread);
+    dList.hidden = name === 'discussions' && !!openThread;
+    dThread.hidden = !(name === 'discussions' && openThread);
+    if (openThread) window.scrollTo({ top: document.querySelector('.tabs').offsetTop - 12 });
   }
 
   function fromHash() {
@@ -157,6 +198,8 @@
     if (h === 'reviews') showTab('reviews');
     else if (h === 'issues') showTab('issues');
     else if (h === 'issue-0008') showTab('issues', true);
+    else if (h === 'discussions') showTab('discussions');
+    else if (h === 'withdrawal') showTab('discussions', true);
     else showTab('overview');
   }
 
@@ -165,6 +208,8 @@
   });
   document.getElementById('open-issue').addEventListener('click', function () { history.replaceState(null, '', '#issue-0008'); showTab('issues', true); });
   document.getElementById('back-issues').addEventListener('click', function () { history.replaceState(null, '', '#issues'); showTab('issues'); });
+  document.getElementById('open-withdrawal').addEventListener('click', function () { history.replaceState(null, '', '#withdrawal'); showTab('discussions', true); });
+  document.getElementById('back-discussions').addEventListener('click', function () { history.replaceState(null, '', '#discussions'); showTab('discussions'); });
   window.addEventListener('hashchange', fromHash);
   fromHash();
 
